@@ -1,0 +1,261 @@
+ <!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sana Bir Yer 💖</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .card {
+        background: rgba(255,255,255,0.95);
+        border-radius: 25px;
+        padding: 30px;
+        max-width: 380px;
+        width: 90%;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        text-align: center;
+    }
+
+    h1 {
+        color: #c94f7c;
+        font-size: 26px;
+        margin-bottom: 5px;
+    }
+
+    .heart {
+        font-size: 40px;
+        animation: beat 1.2s infinite;
+        margin: 10px 0;
+    }
+
+    @keyframes beat {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.2); }
+    }
+
+    .time {
+        font-size: 13px;
+        color: #888;
+        margin-bottom: 15px;
+    }
+
+    .message {
+        font-size: 16px;
+        line-height: 1.7;
+        color: #444;
+        margin-bottom: 25px;
+    }
+
+    button {
+        background: #c94f7c;
+        color: white;
+        border: none;
+        padding: 12px 22px;
+        border-radius: 30px;
+        font-size: 14px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #a93d65;
+    }
+
+    footer {
+        margin-top: 20px;
+        font-size: 12px;
+        color: #aaa;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Senin İçin 💫</h1>
+
+    <div class="heart">❤️</div>
+
+    <div class="time" id="time"></div>
+
+    <div class="message" id="message">
+        Ne yaparsan yap,  
+        nereye gidersen git…  
+        kalbimdeki yerin hep aynı 🤍
+    </div>
+
+    <button onclick="newMessage()">Kalbimden bir cümle 💌</button>
+
+    <footer>
+        Bu sayfa, seni çok seven biri tarafından yapıldı ✨
+    </footer>
+</div>
+
+<script>
+    const messages = [
+        "Gülüşün, en karanlık günleri bile aydınlatıyor 🌙",
+        "Yan yana olmasak bile, kalbim hep seninle 🤍",
+        "Dünyada milyonlarca insan var ama ben seni seçtim ✨",
+        "Sen varken her şey biraz daha güzel 💫",
+        "Bugün de seni sevmenin ne kadar doğru olduğunu düşündüm 💖",
+        "Sessiz kaldığım anlarda bile kalbim sana konuşuyor ❤️"
+    ];
+
+    function newMessage() {
+        const random = Math.floor(Math.random() * messages.length);
+        document.getElementById("message").innerText = messages[random];
+    }
+
+    function updateTime() {
+        const now = new Date();
+        document.getElementById("time").innerText =
+            now.toLocaleDateString("tr-TR") + " • " +
+            now.toLocaleTimeString("tr-TR");
+    }
+
+    setInterval(updateTime, 1000);
+    updateTime();
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sana Bir Yer 💖</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .card {
+        background: rgba(255,255,255,0.95);
+        border-radius: 25px;
+        padding: 30px;
+        max-width: 380px;
+        width: 90%;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        text-align: center;
+    }
+
+    h1 {
+        color: #c94f7c;
+        font-size: 26px;
+        margin-bottom: 5px;
+    }
+
+    .heart {
+        font-size: 40px;
+        animation: beat 1.2s infinite;
+        margin: 10px 0;
+    }
+
+    @keyframes beat {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.2); }
+    }
+
+    .time {
+        font-size: 13px;
+        color: #888;
+        margin-bottom: 15px;
+    }
+
+    .message {
+        font-size: 16px;
+        line-height: 1.7;
+        color: #444;
+        margin-bottom: 25px;
+    }
+
+    button {
+        background: #c94f7c;
+        color: white;
+        border: none;
+        padding: 12px 22px;
+        border-radius: 30px;
+        font-size: 14px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #a93d65;
+    }
+
+    footer {
+        margin-top: 20px;
+        font-size: 12px;
+        color: #aaa;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Senin İçin 💫</h1>
+
+    <div class="heart">❤️</div>
+
+    <div class="time" id="time"></div>
+
+    <div class="message" id="message">
+        Ne yaparsan yap,  
+        nereye gidersen git…  
+        kalbimdeki yerin hep aynı 🤍
+    </div>
+
+    <button onclick="newMessage()">Kalbimden bir cümle 💌</button>
+
+    <footer>
+        Bu sayfa, seni çok seven biri tarafından yapıldı ✨
+    </footer>
+</div>
+
+<script>
+    const messages = [
+        "Gülüşün, en karanlık günleri bile aydınlatıyor 🌙",
+        "Yan yana olmasak bile, kalbim hep seninle 🤍",
+        "Dünyada milyonlarca insan var ama ben seni seçtim ✨",
+        "Sen varken her şey biraz daha güzel 💫",
+        "Bugün de seni sevmenin ne kadar doğru olduğunu düşündüm 💖",
+        "Sessiz kaldığım anlarda bile kalbim sana konuşuyor ❤️"
+    ];
+
+    function newMessage() {
+        const random = Math.floor(Math.random() * messages.length);
+        document.getElementById("message").innerText = messages[random];
+    }
+
+    function updateTime() {
+        const now = new Date();
+        document.getElementById("time").innerText =
+            now.toLocaleDateString("tr-TR") + " • " +
+            now.toLocaleTimeString("tr-TR");
+    }
+
+    setInterval(updateTime, 1000);
+    updateTime();
+</script>
+
+</body>
+</html>
